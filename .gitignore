@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Pytest & Testing Reports
+.pytest_cache/
+report.html
+assets/
+.coverage
+htmlcov/
+
+# Logs & Error Dumps
+*.log
+*.stackdump
+
+# Test Outputs
+screenshots/
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Drafts & Local Documents (Do not push)
+test_cases.md
+test_cases/
+Test_Report.md
+laporan_regression_test.md
